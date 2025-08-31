@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concert Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Concert Registration</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="text" placeholder="Address" required>
+      <input type="tel" placeholder="Phone Number" required>
+      <select required>
+        <option value="" disabled selected>Select Ticket Type</option>
+        <option>General Admission</option>
+        <option>VIP</option>
+        <option>Backstage</option>
+      </select>
+      <input type="number" placeholder="Number of Tickets" min="1" required>
+      
+      <div class="checkbox">
+        <input type="checkbox" required>
+        <label>I accept all the terms</label>
+      </div>
+
+      <div class="button-right">
+        <button type="submit">Register</button>
+      </div>
+    </form>
+    <div class="links">
+      <p>Already have an account? <a href="login.html">Login</a></p>
+    </div>
+  </div>
+</body>
+</html>
